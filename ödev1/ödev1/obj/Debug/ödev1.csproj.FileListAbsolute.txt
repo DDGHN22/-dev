@@ -1,0 +1,11 @@
+C:\Users\lenovo\source\repos\ödev1\ödev1\bin\Debug\ödev1.exe.config
+C:\Users\lenovo\source\repos\ödev1\ödev1\bin\Debug\ödev1.exe
+C:\Users\lenovo\source\repos\ödev1\ödev1\bin\Debug\ödev1.pdb
+C:\Users\lenovo\source\repos\ödev1\ödev1\obj\Debug\ödev1.csproj.AssemblyReference.cache
+C:\Users\lenovo\source\repos\ödev1\ödev1\obj\Debug\ödev1.Form1.resources
+C:\Users\lenovo\source\repos\ödev1\ödev1\obj\Debug\ödev1.Properties.Resources.resources
+C:\Users\lenovo\source\repos\ödev1\ödev1\obj\Debug\ödev1.csproj.GenerateResource.cache
+C:\Users\lenovo\source\repos\ödev1\ödev1\obj\Debug\ödev1.csproj.CoreCompileInputs.cache
+C:\Users\lenovo\source\repos\ödev1\ödev1\obj\Debug\ödev1.exe
+C:\Users\lenovo\source\repos\ödev1\ödev1\obj\Debug\ödev1.pdb
+C:\Users\lenovo\source\repos\ödev1\ödev1\obj\Debug\ödev1.exe.config
